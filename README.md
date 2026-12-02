@@ -41,6 +41,7 @@
   <strong>Back-end & Banco de Dados (Stack PERN)</strong><br/><br/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js" />&nbsp;&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=express" height="40" alt="Express.js" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" height="40" alt="Firebase" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" />
 </div>
 
