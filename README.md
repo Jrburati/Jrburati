@@ -11,6 +11,7 @@
 💻 Técnico em Desenvolvimento de Sistemas<br>
 ⚛️ Front-end com React e JavaScript<br>
 ⚙️ Back-end com Node.js, Express e APIs REST<br>
+🗄️ Modelagem e administração de bancos de dados com PostgreSQL, MySQL e SQL<br>  
 🚀 Em constante evolução como Desenvolvedor Full Stack (PERN)
 </div>
 
